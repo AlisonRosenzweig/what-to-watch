@@ -1,0 +1,3946 @@
+{
+  "version": 1,
+  "region": "US",
+  "source": "starter",
+  "generatedAt": "2026-12-22T17:36:11.537Z",
+  "services": [
+    "netflix",
+    "prime",
+    "max",
+    "disney",
+    "hulu",
+    "apple",
+    "peacock",
+    "paramount"
+  ],
+  "titles": [
+    {
+      "id": "series-1399",
+      "tmdbId": 1399,
+      "imdbId": null,
+      "type": "series",
+      "title": "Game of Thrones",
+      "year": 2011,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 8,
+      "overview": "Nine noble families wage war against each other to gain control over the mythical land of Westeros while an ancient enemy returns after millennia.",
+      "genres": [
+        "drama",
+        "fantasy",
+        "action",
+        "adventure"
+      ],
+      "services": [
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 89,
+      "audienceScore": 85,
+      "certifiedFresh": true,
+      "imdbScore": 9.2,
+      "tmdbScore": 9,
+      "popularity": 410
+    },
+    {
+      "id": "series-1398",
+      "tmdbId": 1398,
+      "imdbId": null,
+      "type": "series",
+      "title": "The Sopranos",
+      "year": 1999,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 6,
+      "overview": "New Jersey mob boss Tony Soprano juggles the ruthless realities of his criminal empire with the anxieties of suburban family life and weekly therapy.",
+      "genres": [
+        "crime",
+        "drama"
+      ],
+      "services": [
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 92,
+      "audienceScore": 95,
+      "certifiedFresh": true,
+      "imdbScore": 9.2,
+      "tmdbScore": 9,
+      "popularity": 245
+    },
+    {
+      "id": "series-1438",
+      "tmdbId": 1438,
+      "imdbId": null,
+      "type": "series",
+      "title": "The Wire",
+      "year": 2002,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 5,
+      "overview": "A panoramic, deeply authentic portrait of Baltimore told through the intersecting lives of homicide detectives, drug dealers, dockworkers, politicians, and schools.",
+      "genres": [
+        "crime",
+        "drama",
+        "thriller"
+      ],
+      "services": [
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 94,
+      "audienceScore": 96,
+      "certifiedFresh": true,
+      "imdbScore": 9.3,
+      "tmdbScore": 9.1,
+      "popularity": 220
+    },
+    {
+      "id": "series-87108",
+      "tmdbId": 87108,
+      "imdbId": null,
+      "type": "series",
+      "title": "Chernobyl",
+      "year": 2019,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 1,
+      "overview": "Dramatizing the true story of the 1986 nuclear disaster and the scientists, firefighters, and ordinary citizens who risked everything to contain an unthinkable catastrophe.",
+      "genres": [
+        "drama",
+        "history",
+        "thriller"
+      ],
+      "services": [
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 95,
+      "audienceScore": 97,
+      "certifiedFresh": true,
+      "imdbScore": 9.3,
+      "tmdbScore": 9.1,
+      "popularity": 260
+    },
+    {
+      "id": "series-76331",
+      "tmdbId": 76331,
+      "imdbId": null,
+      "type": "series",
+      "title": "Succession",
+      "year": 2018,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 4,
+      "overview": "As aging media mogul Logan Roy weighs retirement, his four fiercely ambitious children scheme, backstab, and maneuver for control of his global empire.",
+      "genres": [
+        "drama",
+        "comedy"
+      ],
+      "services": [
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 95,
+      "audienceScore": 88,
+      "certifiedFresh": true,
+      "imdbScore": 8.8,
+      "tmdbScore": 8.6,
+      "popularity": 290
+    },
+    {
+      "id": "series-100088",
+      "tmdbId": 100088,
+      "imdbId": null,
+      "type": "series",
+      "title": "The Last of Us",
+      "year": 2023,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 2,
+      "overview": "Twenty years after a fungal pandemic shatters modern civilization, a hardened smuggler is hired to escort a remarkable teenager across a quarantined America.",
+      "genres": [
+        "drama",
+        "sci-fi",
+        "action",
+        "thriller"
+      ],
+      "services": [
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 96,
+      "audienceScore": 89,
+      "certifiedFresh": true,
+      "imdbScore": 8.7,
+      "tmdbScore": 8.5,
+      "popularity": 390
+    },
+    {
+      "id": "series-111803",
+      "tmdbId": 111803,
+      "imdbId": null,
+      "type": "series",
+      "title": "The White Lotus",
+      "year": 2021,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 3,
+      "overview": "Over one sun-drenched week at an ultra-luxury resort, the dark secrets and class tensions of wealthy guests and weary staff steadily unravel.",
+      "genres": [
+        "comedy",
+        "drama",
+        "mystery"
+      ],
+      "services": [
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 92,
+      "audienceScore": 81,
+      "certifiedFresh": true,
+      "imdbScore": 8,
+      "tmdbScore": 7.8,
+      "popularity": 310
+    },
+    {
+      "id": "series-73586",
+      "tmdbId": 73586,
+      "imdbId": null,
+      "type": "series",
+      "title": "Barry",
+      "year": 2018,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 4,
+      "overview": "A disillusioned Midwestern hitman travels to Los Angeles for a job and unexpectedly discovers a passion for acting inside an eccentric theater class.",
+      "genres": [
+        "comedy",
+        "crime",
+        "drama",
+        "thriller"
+      ],
+      "services": [
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 87,
+      "certifiedFresh": true,
+      "imdbScore": 8.4,
+      "tmdbScore": 8.2,
+      "popularity": 185
+    },
+    {
+      "id": "series-60572",
+      "tmdbId": 60572,
+      "imdbId": null,
+      "type": "series",
+      "title": "True Detective",
+      "year": 2014,
+      "latestYear": 2024,
+      "runtimeMinutes": null,
+      "seasons": 4,
+      "overview": "Anthology crime drama following troubled investigators whose pursuit of haunting unsolved cases forces them to confront their own deepest fractures.",
+      "genres": [
+        "crime",
+        "drama",
+        "mystery",
+        "thriller"
+      ],
+      "services": [
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 82,
+      "audienceScore": 84,
+      "certifiedFresh": false,
+      "imdbScore": 8.9,
+      "tmdbScore": 8.7,
+      "popularity": 250
+    },
+    {
+      "id": "series-124364",
+      "tmdbId": 124364,
+      "imdbId": null,
+      "type": "series",
+      "title": "Hacks",
+      "year": 2021,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 4,
+      "overview": "A legendary Las Vegas stand-up diva and an entitled young comedy writer form a prickly, transformative partnership to keep both of their careers alive.",
+      "genres": [
+        "comedy",
+        "drama"
+      ],
+      "services": [
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 88,
+      "certifiedFresh": false,
+      "imdbScore": 8.2,
+      "tmdbScore": 8,
+      "popularity": 175
+    },
+    {
+      "id": "movie-693134",
+      "tmdbId": 693134,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Dune: Part Two",
+      "year": 2024,
+      "latestYear": null,
+      "runtimeMinutes": 166,
+      "seasons": null,
+      "overview": "Paul Atreides unites with Chani and the Fremen while seeking revenge against the conspirators who destroyed his family on the desert world of Arrakis.",
+      "genres": [
+        "sci-fi",
+        "adventure",
+        "action",
+        "drama"
+      ],
+      "services": [
+        "max",
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 92,
+      "audienceScore": 95,
+      "certifiedFresh": true,
+      "imdbScore": 8.5,
+      "tmdbScore": 8.3,
+      "popularity": 420
+    },
+    {
+      "id": "movie-496243",
+      "tmdbId": 496243,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Parasite",
+      "year": 2019,
+      "latestYear": null,
+      "runtimeMinutes": 132,
+      "seasons": null,
+      "overview": "Greed and class discrimination threaten the newly formed symbiotic relationship between the wealthy Park family and the destitute Kim clan.",
+      "genres": [
+        "thriller",
+        "drama",
+        "comedy"
+      ],
+      "services": [
+        "max",
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 99,
+      "audienceScore": 90,
+      "certifiedFresh": true,
+      "imdbScore": 8.5,
+      "tmdbScore": 8.3,
+      "popularity": 315
+    },
+    {
+      "id": "movie-155",
+      "tmdbId": 155,
+      "imdbId": null,
+      "type": "movie",
+      "title": "The Dark Knight",
+      "year": 2008,
+      "latestYear": null,
+      "runtimeMinutes": 152,
+      "seasons": null,
+      "overview": "Batman raises the stakes in his war on crime when a theatrical, anarchic mastermind known as the Joker plunges Gotham City into chaos.",
+      "genres": [
+        "action",
+        "crime",
+        "drama",
+        "thriller"
+      ],
+      "services": [
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 94,
+      "audienceScore": 94,
+      "certifiedFresh": true,
+      "imdbScore": 9,
+      "tmdbScore": 8.8,
+      "popularity": 380
+    },
+    {
+      "id": "movie-129",
+      "tmdbId": 129,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Spirited Away",
+      "year": 2001,
+      "latestYear": null,
+      "runtimeMinutes": 125,
+      "seasons": null,
+      "overview": "During her family’s move to the suburbs, a ten-year-old girl wanders into a mysterious world ruled by gods, witches, and spirits where humans are transformed into beasts.",
+      "genres": [
+        "animation",
+        "fantasy",
+        "adventure",
+        "family"
+      ],
+      "services": [
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 96,
+      "audienceScore": 96,
+      "certifiedFresh": true,
+      "imdbScore": 8.6,
+      "tmdbScore": 8.4,
+      "popularity": 295
+    },
+    {
+      "id": "movie-278",
+      "tmdbId": 278,
+      "imdbId": null,
+      "type": "movie",
+      "title": "The Shawshank Redemption",
+      "year": 1994,
+      "latestYear": null,
+      "runtimeMinutes": 142,
+      "seasons": null,
+      "overview": "Framed in the 1940s for the double murder of his wife and her lover, a banker begins a new life at Shawshank prison and finds enduring friendship and hope.",
+      "genres": [
+        "drama",
+        "crime"
+      ],
+      "services": [
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 89,
+      "audienceScore": 98,
+      "certifiedFresh": true,
+      "imdbScore": 9.3,
+      "tmdbScore": 9.1,
+      "popularity": 355
+    },
+    {
+      "id": "movie-76341",
+      "tmdbId": 76341,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Mad Max: Fury Road",
+      "year": 2015,
+      "latestYear": null,
+      "runtimeMinutes": 120,
+      "seasons": null,
+      "overview": "Across a stark desert wasteland, a drifter joins a rebellious warrior fleeing a tyrannical warlord in a relentless, high-octane armored pursuit.",
+      "genres": [
+        "action",
+        "adventure",
+        "sci-fi",
+        "thriller"
+      ],
+      "services": [
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 97,
+      "audienceScore": 86,
+      "certifiedFresh": true,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 275
+    },
+    {
+      "id": "movie-545611",
+      "tmdbId": 545611,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Everything Everywhere All at Once",
+      "year": 2022,
+      "latestYear": null,
+      "runtimeMinutes": 139,
+      "seasons": null,
+      "overview": "An overwhelmed laundromat owner is swept into an audacious multiverse adventure where she alone can channel versions of herself to save her family and reality.",
+      "genres": [
+        "action",
+        "adventure",
+        "sci-fi",
+        "comedy",
+        "drama"
+      ],
+      "services": [
+        "max",
+        "paramount"
+      ],
+      "posterPath": null,
+      "criticScore": 93,
+      "audienceScore": 78,
+      "certifiedFresh": true,
+      "imdbScore": 7.8,
+      "tmdbScore": 7.6,
+      "popularity": 305
+    },
+    {
+      "id": "movie-244786",
+      "tmdbId": 244786,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Whiplash",
+      "year": 2014,
+      "latestYear": null,
+      "runtimeMinutes": 107,
+      "seasons": null,
+      "overview": "A driven young jazz drummer enrolls at an elite Manhattan conservatory, where a ruthless perfectionist instructor pushes him to the brink of obsession.",
+      "genres": [
+        "drama",
+        "thriller"
+      ],
+      "services": [
+        "max",
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 94,
+      "audienceScore": 94,
+      "certifiedFresh": true,
+      "imdbScore": 8.5,
+      "tmdbScore": 8.3,
+      "popularity": 255
+    },
+    {
+      "id": "movie-530385",
+      "tmdbId": 530385,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Midsommar",
+      "year": 2019,
+      "latestYear": null,
+      "runtimeMinutes": 148,
+      "seasons": null,
+      "overview": "A grieving couple travels with friends to a remote Swedish village for a once-in-a-lifetime midsummer festival that descends into a sunlit pagan nightmare.",
+      "genres": [
+        "horror",
+        "mystery",
+        "drama",
+        "thriller"
+      ],
+      "services": [
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 83,
+      "audienceScore": 63,
+      "certifiedFresh": false,
+      "imdbScore": 7.1,
+      "tmdbScore": 6.9,
+      "popularity": 195
+    },
+    {
+      "id": "movie-238",
+      "tmdbId": 238,
+      "imdbId": null,
+      "type": "movie",
+      "title": "The Godfather",
+      "year": 1972,
+      "latestYear": null,
+      "runtimeMinutes": 175,
+      "seasons": null,
+      "overview": "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant youngest son.",
+      "genres": [
+        "crime",
+        "drama"
+      ],
+      "services": [
+        "paramount",
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 97,
+      "audienceScore": 98,
+      "certifiedFresh": true,
+      "imdbScore": 9.2,
+      "tmdbScore": 9,
+      "popularity": 340
+    },
+    {
+      "id": "series-1396",
+      "tmdbId": 1396,
+      "imdbId": null,
+      "type": "series",
+      "title": "Breaking Bad",
+      "year": 2008,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 5,
+      "overview": "A mild-mannered high school chemistry teacher diagnosed with terminal cancer turns to cooking methamphetamine with a former student to secure his family’s future.",
+      "genres": [
+        "crime",
+        "drama",
+        "thriller"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 96,
+      "audienceScore": 97,
+      "certifiedFresh": true,
+      "imdbScore": 9.5,
+      "tmdbScore": 9.3,
+      "popularity": 430
+    },
+    {
+      "id": "series-60059",
+      "tmdbId": 60059,
+      "imdbId": null,
+      "type": "series",
+      "title": "Better Call Saul",
+      "year": 2015,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 6,
+      "overview": "Six years before meeting Walter White, small-time lawyer Jimmy McGill struggles to make his mark as he slowly transforms into the flamboyant Saul Goodman.",
+      "genres": [
+        "crime",
+        "drama"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 96,
+      "certifiedFresh": true,
+      "imdbScore": 9,
+      "tmdbScore": 8.8,
+      "popularity": 295
+    },
+    {
+      "id": "series-66732",
+      "tmdbId": 66732,
+      "imdbId": null,
+      "type": "series",
+      "title": "Stranger Things",
+      "year": 2016,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 5,
+      "overview": "When a young boy vanishes in 1980s Indiana, his friends and family uncover top-secret government experiments, terrifying supernatural forces, and a girl with extraordinary powers.",
+      "genres": [
+        "sci-fi",
+        "fantasy",
+        "mystery",
+        "horror",
+        "drama"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 91,
+      "audienceScore": 90,
+      "certifiedFresh": true,
+      "imdbScore": 8.7,
+      "tmdbScore": 8.5,
+      "popularity": 450
+    },
+    {
+      "id": "series-94605",
+      "tmdbId": 94605,
+      "imdbId": null,
+      "type": "series",
+      "title": "Arcane",
+      "year": 2021,
+      "latestYear": 2024,
+      "runtimeMinutes": null,
+      "seasons": 2,
+      "overview": "Amid the stark divide between utopian Piltover and the oppressed undercity of Zaun, two sisters find themselves fighting on opposite sides of a volatile conflict.",
+      "genres": [
+        "animation",
+        "sci-fi",
+        "fantasy",
+        "action",
+        "drama"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 100,
+      "audienceScore": 94,
+      "certifiedFresh": true,
+      "imdbScore": 9,
+      "tmdbScore": 8.8,
+      "popularity": 340
+    },
+    {
+      "id": "series-70523",
+      "tmdbId": 70523,
+      "imdbId": null,
+      "type": "series",
+      "title": "Dark",
+      "year": 2017,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 3,
+      "overview": "A missing child in a quiet German town exposes a mind-bending conspiracy spanning four interconnected families across multiple generations and timelines.",
+      "genres": [
+        "sci-fi",
+        "mystery",
+        "thriller",
+        "drama"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 95,
+      "audienceScore": 94,
+      "certifiedFresh": true,
+      "imdbScore": 8.7,
+      "tmdbScore": 8.5,
+      "popularity": 265
+    },
+    {
+      "id": "series-87739",
+      "tmdbId": 87739,
+      "imdbId": null,
+      "type": "series",
+      "title": "The Queen’s Gambit",
+      "year": 2020,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 1,
+      "overview": "In a 1950s Kentucky orphanage, a quiet girl discovers an astonishing talent for chess while waging a private battle against addiction on her rise to world mastery.",
+      "genres": [
+        "drama",
+        "history"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 96,
+      "audienceScore": 94,
+      "certifiedFresh": true,
+      "imdbScore": 8.5,
+      "tmdbScore": 8.3,
+      "popularity": 280
+    },
+    {
+      "id": "series-154385",
+      "tmdbId": 154385,
+      "imdbId": null,
+      "type": "series",
+      "title": "Beef",
+      "year": 2023,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 1,
+      "overview": "A failing contractor and a burnt-out entrepreneur let a petty road-rage incident escalate into an all-consuming feud that unravels both of their lives.",
+      "genres": [
+        "comedy",
+        "drama",
+        "thriller"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 86,
+      "certifiedFresh": true,
+      "imdbScore": 8,
+      "tmdbScore": 7.8,
+      "popularity": 225
+    },
+    {
+      "id": "series-67744",
+      "tmdbId": 67744,
+      "imdbId": null,
+      "type": "series",
+      "title": "Mindhunter",
+      "year": 2017,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 2,
+      "overview": "In the late 1970s, two FBI agents pioneer criminal profiling by interviewing imprisoned serial killers to understand how damaged minds operate.",
+      "genres": [
+        "crime",
+        "drama",
+        "thriller",
+        "mystery"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 97,
+      "audienceScore": 95,
+      "certifiedFresh": true,
+      "imdbScore": 8.6,
+      "tmdbScore": 8.4,
+      "popularity": 235
+    },
+    {
+      "id": "series-61222",
+      "tmdbId": 61222,
+      "imdbId": null,
+      "type": "series",
+      "title": "BoJack Horseman",
+      "year": 2014,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 6,
+      "overview": "A washed-up 1990s sitcom star living in Hollywood wrestles with fame, self-sabotage, and the search for genuine connection in a sharp, bittersweet satire.",
+      "genres": [
+        "animation",
+        "comedy",
+        "drama"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 93,
+      "audienceScore": 94,
+      "certifiedFresh": true,
+      "imdbScore": 8.8,
+      "tmdbScore": 8.6,
+      "popularity": 210
+    },
+    {
+      "id": "series-93405",
+      "tmdbId": 93405,
+      "imdbId": null,
+      "type": "series",
+      "title": "Squid Game",
+      "year": 2021,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 3,
+      "overview": "Hundreds of debt-ridden contestants accept a mysterious invitation to compete in deadly versions of children’s games for a life-changing cash prize.",
+      "genres": [
+        "action",
+        "thriller",
+        "drama",
+        "mystery"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 95,
+      "audienceScore": 84,
+      "certifiedFresh": true,
+      "imdbScore": 8,
+      "tmdbScore": 7.8,
+      "popularity": 405
+    },
+    {
+      "id": "movie-324857",
+      "tmdbId": 324857,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Spider-Man: Into the Spider-Verse",
+      "year": 2018,
+      "latestYear": null,
+      "runtimeMinutes": 117,
+      "seasons": null,
+      "overview": "Brooklyn teen Miles Morales becomes Spider-Man and teams up with counterparts from parallel dimensions to stop a threat to all reality.",
+      "genres": [
+        "animation",
+        "action",
+        "adventure",
+        "sci-fi",
+        "comedy"
+      ],
+      "services": [
+        "netflix",
+        "disney"
+      ],
+      "posterPath": null,
+      "criticScore": 97,
+      "audienceScore": 94,
+      "certifiedFresh": true,
+      "imdbScore": 8.4,
+      "tmdbScore": 8.2,
+      "popularity": 330
+    },
+    {
+      "id": "movie-546554",
+      "tmdbId": 546554,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Knives Out",
+      "year": 2019,
+      "latestYear": null,
+      "runtimeMinutes": 130,
+      "seasons": null,
+      "overview": "When a renowned crime novelist is found dead just after his 85th birthday, an incisive detective untangles a web of lies among his eccentric, grasping family.",
+      "genres": [
+        "mystery",
+        "comedy",
+        "crime",
+        "thriller"
+      ],
+      "services": [
+        "netflix",
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 97,
+      "audienceScore": 92,
+      "certifiedFresh": true,
+      "imdbScore": 7.9,
+      "tmdbScore": 7.7,
+      "popularity": 290
+    },
+    {
+      "id": "movie-661374",
+      "tmdbId": 661374,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Glass Onion: A Knives Out Mystery",
+      "year": 2022,
+      "latestYear": null,
+      "runtimeMinutes": 139,
+      "seasons": null,
+      "overview": "Detective Benoit Blanc travels to a tech billionaire’s private Greek island where an elaborate murder-mystery party turns genuinely lethal.",
+      "genres": [
+        "mystery",
+        "comedy",
+        "crime"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 91,
+      "audienceScore": 92,
+      "certifiedFresh": true,
+      "imdbScore": 7.1,
+      "tmdbScore": 6.9,
+      "popularity": 240
+    },
+    {
+      "id": "movie-49046",
+      "tmdbId": 49046,
+      "imdbId": null,
+      "type": "movie",
+      "title": "All Quiet on the Western Front",
+      "year": 2022,
+      "latestYear": null,
+      "runtimeMinutes": 148,
+      "seasons": null,
+      "overview": "A teenage German soldier’s initial euphoria on the World War I front lines collapses into mud, terror, and a desperate fight for survival.",
+      "genres": [
+        "war",
+        "drama",
+        "action",
+        "history"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 90,
+      "audienceScore": 90,
+      "certifiedFresh": true,
+      "imdbScore": 7.8,
+      "tmdbScore": 7.6,
+      "popularity": 250
+    },
+    {
+      "id": "movie-508965",
+      "tmdbId": 508965,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Klaus",
+      "year": 2019,
+      "latestYear": null,
+      "runtimeMinutes": 96,
+      "seasons": null,
+      "overview": "A selfish postman exiled to a frozen Arctic island strikes an unlikely friendship with a reclusive toymaker, sparking a joyful legend.",
+      "genres": [
+        "animation",
+        "family",
+        "comedy",
+        "adventure"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 95,
+      "audienceScore": 96,
+      "certifiedFresh": true,
+      "imdbScore": 8.2,
+      "tmdbScore": 8,
+      "popularity": 230
+    },
+    {
+      "id": "movie-37799",
+      "tmdbId": 37799,
+      "imdbId": null,
+      "type": "movie",
+      "title": "The Social Network",
+      "year": 2010,
+      "latestYear": null,
+      "runtimeMinutes": 120,
+      "seasons": null,
+      "overview": "As Harvard student Mark Zuckerberg creates the social networking site that becomes Facebook, overnight success ignites bitter lawsuits and fractured friendships.",
+      "genres": [
+        "drama",
+        "history"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 96,
+      "audienceScore": 87,
+      "certifiedFresh": true,
+      "imdbScore": 7.8,
+      "tmdbScore": 7.6,
+      "popularity": 245
+    },
+    {
+      "id": "movie-419430",
+      "tmdbId": 419430,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Get Out",
+      "year": 2017,
+      "latestYear": null,
+      "runtimeMinutes": 104,
+      "seasons": null,
+      "overview": "A young Black photographer visits his girlfriend’s wealthy family estate for the weekend and uncovers a disturbing secret beneath their warm facade.",
+      "genres": [
+        "horror",
+        "mystery",
+        "thriller"
+      ],
+      "services": [
+        "netflix",
+        "peacock"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 86,
+      "certifiedFresh": true,
+      "imdbScore": 7.8,
+      "tmdbScore": 7.6,
+      "popularity": 270
+    },
+    {
+      "id": "movie-680",
+      "tmdbId": 680,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Pulp Fiction",
+      "year": 1994,
+      "latestYear": null,
+      "runtimeMinutes": 154,
+      "seasons": null,
+      "overview": "The lives of two philosophical hitmen, a boxer, a gangster’s wife, and a pair of diner bandits intertwine in four darkly comic tales of redemption.",
+      "genres": [
+        "crime",
+        "thriller",
+        "drama",
+        "comedy"
+      ],
+      "services": [
+        "netflix",
+        "paramount"
+      ],
+      "posterPath": null,
+      "criticScore": 92,
+      "audienceScore": 96,
+      "certifiedFresh": true,
+      "imdbScore": 8.9,
+      "tmdbScore": 8.7,
+      "popularity": 320
+    },
+    {
+      "id": "movie-791373",
+      "tmdbId": 791373,
+      "imdbId": null,
+      "type": "movie",
+      "title": "The Mitchells vs. the Machines",
+      "year": 2021,
+      "latestYear": null,
+      "runtimeMinutes": 114,
+      "seasons": null,
+      "overview": "A quirky, dysfunctional family’s cross-country road trip becomes humanity’s last hope when a tech uprising turns everyday electronics against the world.",
+      "genres": [
+        "animation",
+        "comedy",
+        "sci-fi",
+        "family",
+        "adventure"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 97,
+      "audienceScore": 88,
+      "certifiedFresh": true,
+      "imdbScore": 7.6,
+      "tmdbScore": 7.4,
+      "popularity": 215
+    },
+    {
+      "id": "movie-512195",
+      "tmdbId": 512195,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Red Notice",
+      "year": 2021,
+      "latestYear": null,
+      "runtimeMinutes": 118,
+      "seasons": null,
+      "overview": "An FBI profiler reluctantly partners with the world’s greatest art thief to catch an elusive rival in a globetrotting heist caper.",
+      "genres": [
+        "action",
+        "comedy",
+        "crime",
+        "thriller"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 37,
+      "audienceScore": 92,
+      "certifiedFresh": false,
+      "imdbScore": 6.3,
+      "tmdbScore": 6.1,
+      "popularity": 285
+    },
+    {
+      "id": "movie-976573",
+      "tmdbId": 976573,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Hit Man",
+      "year": 2023,
+      "latestYear": null,
+      "runtimeMinutes": 115,
+      "seasons": null,
+      "overview": "A mild-mannered philosophy professor who moonlights as a fake hit man for New Orleans police breaks protocol to help a woman in distress.",
+      "genres": [
+        "comedy",
+        "romance",
+        "crime",
+        "thriller"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 95,
+      "audienceScore": 91,
+      "certifiedFresh": true,
+      "imdbScore": 6.8,
+      "tmdbScore": 6.6,
+      "popularity": 205
+    },
+    {
+      "id": "movie-700391",
+      "tmdbId": 700391,
+      "imdbId": null,
+      "type": "movie",
+      "title": "13th",
+      "year": 2016,
+      "latestYear": null,
+      "runtimeMinutes": 100,
+      "seasons": null,
+      "overview": "Scholars, activists, and politicians trace the history of racial inequality in the United States, examining the intersection of race, justice, and mass incarceration.",
+      "genres": [
+        "documentary",
+        "history",
+        "crime"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 97,
+      "audienceScore": 91,
+      "certifiedFresh": false,
+      "imdbScore": 8.2,
+      "tmdbScore": 8,
+      "popularity": 160
+    },
+    {
+      "id": "series-60625",
+      "tmdbId": 60625,
+      "imdbId": null,
+      "type": "series",
+      "title": "Ripley",
+      "year": 2024,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 1,
+      "overview": "In early 1960s Italy, a calculating grifter hired to retrieve a wealthy industrialist’s wayward son slips into a sleek web of deceit and murder.",
+      "genres": [
+        "thriller",
+        "crime",
+        "drama",
+        "mystery"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 86,
+      "audienceScore": 83,
+      "certifiedFresh": true,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 190
+    },
+    {
+      "id": "series-76479",
+      "tmdbId": 76479,
+      "imdbId": null,
+      "type": "series",
+      "title": "The Boys",
+      "year": 2019,
+      "latestYear": 2024,
+      "runtimeMinutes": null,
+      "seasons": 4,
+      "overview": "A ragtag squad of vigilantes sets out to expose and dismantle a corrupt conglomerate of celebrity superheroes who abuse their godlike powers.",
+      "genres": [
+        "action",
+        "sci-fi",
+        "comedy",
+        "crime",
+        "drama"
+      ],
+      "services": [
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 93,
+      "audienceScore": 76,
+      "certifiedFresh": true,
+      "imdbScore": 8.7,
+      "tmdbScore": 8.5,
+      "popularity": 395
+    },
+    {
+      "id": "series-106379",
+      "tmdbId": 106379,
+      "imdbId": null,
+      "type": "series",
+      "title": "Fallout",
+      "year": 2024,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 2,
+      "overview": "Two centuries after nuclear apocalypse, an optimistic vault dweller ventures into the bizarre, violent wasteland of retro-futuristic Los Angeles.",
+      "genres": [
+        "sci-fi",
+        "action",
+        "adventure",
+        "drama",
+        "comedy"
+      ],
+      "services": [
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 94,
+      "audienceScore": 92,
+      "certifiedFresh": true,
+      "imdbScore": 8.4,
+      "tmdbScore": 8.2,
+      "popularity": 385
+    },
+    {
+      "id": "series-67070",
+      "tmdbId": 67070,
+      "imdbId": null,
+      "type": "series",
+      "title": "Fleabag",
+      "year": 2016,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 2,
+      "overview": "A razor-sharp, dry-witted London woman navigates grief, family chaos, and modern romance while breaking the fourth wall with disarming honesty.",
+      "genres": [
+        "comedy",
+        "drama"
+      ],
+      "services": [
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 100,
+      "audienceScore": 93,
+      "certifiedFresh": true,
+      "imdbScore": 8.7,
+      "tmdbScore": 8.5,
+      "popularity": 230
+    },
+    {
+      "id": "series-95557",
+      "tmdbId": 95557,
+      "imdbId": null,
+      "type": "series",
+      "title": "Invincible",
+      "year": 2021,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 3,
+      "overview": "Teenager Mark Grayson inherits superpowers from Earth’s mightiest hero—only to uncover a shocking truth about his father’s real legacy.",
+      "genres": [
+        "animation",
+        "action",
+        "sci-fi",
+        "drama",
+        "adventure"
+      ],
+      "services": [
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 99,
+      "audienceScore": 89,
+      "certifiedFresh": true,
+      "imdbScore": 8.7,
+      "tmdbScore": 8.5,
+      "popularity": 325
+    },
+    {
+      "id": "series-70796",
+      "tmdbId": 70796,
+      "imdbId": null,
+      "type": "series",
+      "title": "The Marvelous Mrs. Maisel",
+      "year": 2017,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 5,
+      "overview": "In late-1950s New York, a sharp-tongued housewife whose tidy life falls apart discovers an electrifying hidden gift for stand-up comedy.",
+      "genres": [
+        "comedy",
+        "drama",
+        "history"
+      ],
+      "services": [
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 90,
+      "audienceScore": 86,
+      "certifiedFresh": true,
+      "imdbScore": 8.7,
+      "tmdbScore": 8.5,
+      "popularity": 210
+    },
+    {
+      "id": "series-63639",
+      "tmdbId": 63639,
+      "imdbId": null,
+      "type": "series",
+      "title": "The Expanse",
+      "year": 2015,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 6,
+      "overview": "Centuries in the future, a hardened detective and a rogue ship’s crew unravel a conspiracy threatening the fragile peace between Earth, Mars, and the Asteroid Belt.",
+      "genres": [
+        "sci-fi",
+        "drama",
+        "mystery",
+        "thriller"
+      ],
+      "services": [
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 95,
+      "audienceScore": 92,
+      "certifiedFresh": true,
+      "imdbScore": 8.5,
+      "tmdbScore": 8.3,
+      "popularity": 240
+    },
+    {
+      "id": "series-108978",
+      "tmdbId": 108978,
+      "imdbId": null,
+      "type": "series",
+      "title": "Reacher",
+      "year": 2022,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 3,
+      "overview": "When retired military police investigator Jack Reacher drifts into a small town and is framed for murder, he uncovers a deep-seated conspiracy.",
+      "genres": [
+        "action",
+        "crime",
+        "thriller",
+        "drama"
+      ],
+      "services": [
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 96,
+      "audienceScore": 87,
+      "certifiedFresh": true,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 345
+    },
+    {
+      "id": "movie-157336",
+      "tmdbId": 157336,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Interstellar",
+      "year": 2014,
+      "latestYear": null,
+      "runtimeMinutes": 169,
+      "seasons": null,
+      "overview": "With Earth’s biosphere failing, a former NASA pilot leads a daring mission through a wormhole near Saturn to find a new habitable home for humanity.",
+      "genres": [
+        "sci-fi",
+        "adventure",
+        "drama"
+      ],
+      "services": [
+        "prime",
+        "paramount"
+      ],
+      "posterPath": null,
+      "criticScore": 73,
+      "audienceScore": 86,
+      "certifiedFresh": false,
+      "imdbScore": 8.7,
+      "tmdbScore": 8.5,
+      "popularity": 415
+    },
+    {
+      "id": "movie-502033",
+      "tmdbId": 502033,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Sound of Metal",
+      "year": 2019,
+      "latestYear": null,
+      "runtimeMinutes": 120,
+      "seasons": null,
+      "overview": "A heavy-metal drummer’s world unravels when he suddenly loses his hearing, forcing him to confront silence, identity, and acceptance in a deaf community.",
+      "genres": [
+        "drama"
+      ],
+      "services": [
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 97,
+      "audienceScore": 89,
+      "certifiedFresh": false,
+      "imdbScore": 7.7,
+      "tmdbScore": 7.5,
+      "popularity": 175
+    },
+    {
+      "id": "movie-416477",
+      "tmdbId": 416477,
+      "imdbId": null,
+      "type": "movie",
+      "title": "The Big Sick",
+      "year": 2017,
+      "latestYear": null,
+      "runtimeMinutes": 120,
+      "seasons": null,
+      "overview": "Pakistan-born comedian Kumail and grad student Emily fall hard for each other, until a cultural divide and a sudden medical crisis bring their worlds together.",
+      "genres": [
+        "comedy",
+        "romance",
+        "drama"
+      ],
+      "services": [
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 88,
+      "certifiedFresh": true,
+      "imdbScore": 7.5,
+      "tmdbScore": 7.3,
+      "popularity": 180
+    },
+    {
+      "id": "movie-334541",
+      "tmdbId": 334541,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Manchester by the Sea",
+      "year": 2016,
+      "latestYear": null,
+      "runtimeMinutes": 137,
+      "seasons": null,
+      "overview": "After his older brother dies unexpectedly, a solitary Boston janitor returns to his Massachusetts hometown to care for his teenage nephew and face his past.",
+      "genres": [
+        "drama"
+      ],
+      "services": [
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 96,
+      "audienceScore": 78,
+      "certifiedFresh": true,
+      "imdbScore": 7.8,
+      "tmdbScore": 7.6,
+      "popularity": 190
+    },
+    {
+      "id": "movie-530915",
+      "tmdbId": 530915,
+      "imdbId": null,
+      "type": "movie",
+      "title": "1917",
+      "year": 2019,
+      "latestYear": null,
+      "runtimeMinutes": 119,
+      "seasons": null,
+      "overview": "At the height of World War I, two young British soldiers race against time across enemy territory to deliver a message that could save 1,600 men.",
+      "genres": [
+        "war",
+        "drama",
+        "action",
+        "history",
+        "thriller"
+      ],
+      "services": [
+        "prime",
+        "peacock"
+      ],
+      "posterPath": null,
+      "criticScore": 88,
+      "audienceScore": 88,
+      "certifiedFresh": true,
+      "imdbScore": 8.2,
+      "tmdbScore": 8,
+      "popularity": 265
+    },
+    {
+      "id": "movie-1058694",
+      "tmdbId": 1058694,
+      "imdbId": null,
+      "type": "movie",
+      "title": "American Fiction",
+      "year": 2023,
+      "latestYear": null,
+      "runtimeMinutes": 117,
+      "seasons": null,
+      "overview": "Fed up with an establishment that profits from tired stereotypes, a frustrated novelist writes an outlandish satire under a pseudonym—and watches it become a sensation.",
+      "genres": [
+        "comedy",
+        "drama"
+      ],
+      "services": [
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 93,
+      "audienceScore": 96,
+      "certifiedFresh": true,
+      "imdbScore": 7.5,
+      "tmdbScore": 7.3,
+      "popularity": 205
+    },
+    {
+      "id": "movie-27205",
+      "tmdbId": 27205,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Inception",
+      "year": 2010,
+      "latestYear": null,
+      "runtimeMinutes": 148,
+      "seasons": null,
+      "overview": "A skilled thief who extracts secrets from the subconscious during dreams is offered a chance at redemption if he can plant an idea instead.",
+      "genres": [
+        "action",
+        "sci-fi",
+        "thriller",
+        "adventure"
+      ],
+      "services": [
+        "prime",
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 87,
+      "audienceScore": 91,
+      "certifiedFresh": true,
+      "imdbScore": 8.8,
+      "tmdbScore": 8.6,
+      "popularity": 365
+    },
+    {
+      "id": "movie-1124",
+      "tmdbId": 1124,
+      "imdbId": null,
+      "type": "movie",
+      "title": "The Prestige",
+      "year": 2006,
+      "latestYear": null,
+      "runtimeMinutes": 130,
+      "seasons": null,
+      "overview": "In 1890s London, two rival stage magicians escalate a bitter feud into an obsessive, dangerous quest to create the ultimate illusion.",
+      "genres": [
+        "drama",
+        "mystery",
+        "thriller",
+        "sci-fi"
+      ],
+      "services": [
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 77,
+      "audienceScore": 92,
+      "certifiedFresh": false,
+      "imdbScore": 8.5,
+      "tmdbScore": 8.3,
+      "popularity": 255
+    },
+    {
+      "id": "movie-840430",
+      "tmdbId": 840430,
+      "imdbId": null,
+      "type": "movie",
+      "title": "The Holdovers",
+      "year": 2023,
+      "latestYear": null,
+      "runtimeMinutes": 133,
+      "seasons": null,
+      "overview": "A curmudgeonly prep-school teacher stuck on campus over Christmas break forms an unexpected bond with a sharp-witted troubled student and the head cook.",
+      "genres": [
+        "comedy",
+        "drama"
+      ],
+      "services": [
+        "prime",
+        "peacock"
+      ],
+      "posterPath": null,
+      "criticScore": 97,
+      "audienceScore": 92,
+      "certifiedFresh": true,
+      "imdbScore": 7.9,
+      "tmdbScore": 7.7,
+      "popularity": 230
+    },
+    {
+      "id": "series-83867",
+      "tmdbId": 83867,
+      "imdbId": null,
+      "type": "series",
+      "title": "Andor",
+      "year": 2022,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 2,
+      "overview": "In an era of rising Imperial tyranny, cynical thief Cassian Andor is drawn onto the dangerous path that will forge a galaxy-wide rebellion.",
+      "genres": [
+        "sci-fi",
+        "action",
+        "thriller",
+        "drama",
+        "adventure"
+      ],
+      "services": [
+        "disney"
+      ],
+      "posterPath": null,
+      "criticScore": 96,
+      "audienceScore": 87,
+      "certifiedFresh": true,
+      "imdbScore": 8.5,
+      "tmdbScore": 8.3,
+      "popularity": 310
+    },
+    {
+      "id": "series-82856",
+      "tmdbId": 82856,
+      "imdbId": null,
+      "type": "series",
+      "title": "The Mandalorian",
+      "year": 2019,
+      "latestYear": 2023,
+      "runtimeMinutes": null,
+      "seasons": 3,
+      "overview": "A lone bounty hunter operating on the outer fringes of the galaxy takes an unexpected turn when he chooses to protect a mysterious Force-sensitive child.",
+      "genres": [
+        "sci-fi",
+        "action",
+        "adventure",
+        "fantasy"
+      ],
+      "services": [
+        "disney"
+      ],
+      "posterPath": null,
+      "criticScore": 90,
+      "audienceScore": 78,
+      "certifiedFresh": true,
+      "imdbScore": 8.6,
+      "tmdbScore": 8.4,
+      "popularity": 335
+    },
+    {
+      "id": "series-82728",
+      "tmdbId": 82728,
+      "imdbId": null,
+      "type": "series",
+      "title": "Bluey",
+      "year": 2018,
+      "latestYear": 2024,
+      "runtimeMinutes": null,
+      "seasons": 3,
+      "overview": "An inexhaustible six-year-old Blue Heeler pup turns everyday family life in Brisbane into endlessly imaginative, unexpectedly heartfelt adventures.",
+      "genres": [
+        "animation",
+        "family",
+        "comedy"
+      ],
+      "services": [
+        "disney"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 96,
+      "certifiedFresh": true,
+      "imdbScore": 9.3,
+      "tmdbScore": 9.1,
+      "popularity": 350
+    },
+    {
+      "id": "series-40075",
+      "tmdbId": 40075,
+      "imdbId": null,
+      "type": "series",
+      "title": "Gravity Falls",
+      "year": 2012,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 2,
+      "overview": "Twin siblings sent to spend the summer with their scheming great-uncle in a sleepy Oregon town discover a hidden journal of bizarre supernatural mysteries.",
+      "genres": [
+        "animation",
+        "mystery",
+        "comedy",
+        "adventure",
+        "family",
+        "fantasy"
+      ],
+      "services": [
+        "disney",
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 100,
+      "audienceScore": 95,
+      "certifiedFresh": true,
+      "imdbScore": 8.9,
+      "tmdbScore": 8.7,
+      "popularity": 220
+    },
+    {
+      "id": "series-85271",
+      "tmdbId": 85271,
+      "imdbId": null,
+      "type": "series",
+      "title": "WandaVision",
+      "year": 2021,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 1,
+      "overview": "Living idealized suburban lives through shifting decades of classic television sitcoms, Wanda and Vision begin to suspect everything is not as it seems.",
+      "genres": [
+        "sci-fi",
+        "mystery",
+        "drama",
+        "comedy",
+        "fantasy"
+      ],
+      "services": [
+        "disney"
+      ],
+      "posterPath": null,
+      "criticScore": 92,
+      "audienceScore": 88,
+      "certifiedFresh": true,
+      "imdbScore": 7.9,
+      "tmdbScore": 7.7,
+      "popularity": 225
+    },
+    {
+      "id": "movie-354912",
+      "tmdbId": 354912,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Coco",
+      "year": 2017,
+      "latestYear": null,
+      "runtimeMinutes": 105,
+      "seasons": null,
+      "overview": "Aspiring young musician Miguel journeys into the vibrant Land of the Dead to unlock the real story behind his family’s generations-old ban on music.",
+      "genres": [
+        "animation",
+        "family",
+        "fantasy",
+        "adventure",
+        "comedy"
+      ],
+      "services": [
+        "disney"
+      ],
+      "posterPath": null,
+      "criticScore": 97,
+      "audienceScore": 94,
+      "certifiedFresh": true,
+      "imdbScore": 8.4,
+      "tmdbScore": 8.2,
+      "popularity": 295
+    },
+    {
+      "id": "movie-10681",
+      "tmdbId": 10681,
+      "imdbId": null,
+      "type": "movie",
+      "title": "WALL·E",
+      "year": 2008,
+      "latestYear": null,
+      "runtimeMinutes": 98,
+      "seasons": null,
+      "overview": "After centuries of tidying a deserted Earth alone, a curious waste-collecting robot follows a sleek probe across space on a journey that decides humanity’s fate.",
+      "genres": [
+        "animation",
+        "sci-fi",
+        "family",
+        "romance",
+        "adventure"
+      ],
+      "services": [
+        "disney"
+      ],
+      "posterPath": null,
+      "criticScore": 95,
+      "audienceScore": 90,
+      "certifiedFresh": true,
+      "imdbScore": 8.4,
+      "tmdbScore": 8.2,
+      "popularity": 260
+    },
+    {
+      "id": "movie-150540",
+      "tmdbId": 150540,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Inside Out",
+      "year": 2015,
+      "latestYear": null,
+      "runtimeMinutes": 95,
+      "seasons": null,
+      "overview": "When eleven-year-old Riley moves to a new city, Joy and Sadness get lost in the labyrinth of her mind, leaving Anger, Fear, and Disgust at the controls.",
+      "genres": [
+        "animation",
+        "family",
+        "comedy",
+        "drama"
+      ],
+      "services": [
+        "disney"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 89,
+      "certifiedFresh": true,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 285
+    },
+    {
+      "id": "movie-508442",
+      "tmdbId": 508442,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Soul",
+      "year": 2020,
+      "latestYear": null,
+      "runtimeMinutes": 100,
+      "seasons": null,
+      "overview": "A middle-school band teacher who finally lands the jazz gig of his dreams finds his soul separated from his body and learns what truly makes life worth living.",
+      "genres": [
+        "animation",
+        "comedy",
+        "drama",
+        "family",
+        "fantasy"
+      ],
+      "services": [
+        "disney"
+      ],
+      "posterPath": null,
+      "criticScore": 95,
+      "audienceScore": 88,
+      "certifiedFresh": true,
+      "imdbScore": 8,
+      "tmdbScore": 7.8,
+      "popularity": 240
+    },
+    {
+      "id": "movie-2062",
+      "tmdbId": 2062,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Ratatouille",
+      "year": 2007,
+      "latestYear": null,
+      "runtimeMinutes": 111,
+      "seasons": null,
+      "overview": "A Parisian rat with an extraordinary palate forms an unlikely kitchen alliance with a clumsy garbage boy at one of France’s finest restaurants.",
+      "genres": [
+        "animation",
+        "comedy",
+        "family",
+        "fantasy"
+      ],
+      "services": [
+        "disney"
+      ],
+      "posterPath": null,
+      "criticScore": 96,
+      "audienceScore": 87,
+      "certifiedFresh": true,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 270
+    },
+    {
+      "id": "movie-9806",
+      "tmdbId": 9806,
+      "imdbId": null,
+      "type": "movie",
+      "title": "The Incredibles",
+      "year": 2004,
+      "latestYear": null,
+      "runtimeMinutes": 115,
+      "seasons": null,
+      "overview": "Forced into quiet suburban retirement, a family of undercover superheroes is pulled back into action when a mysterious villain lures Mr. Incredible to a remote island.",
+      "genres": [
+        "animation",
+        "action",
+        "adventure",
+        "family",
+        "comedy"
+      ],
+      "services": [
+        "disney"
+      ],
+      "posterPath": null,
+      "criticScore": 97,
+      "audienceScore": 75,
+      "certifiedFresh": true,
+      "imdbScore": 8,
+      "tmdbScore": 7.8,
+      "popularity": 255
+    },
+    {
+      "id": "movie-299534",
+      "tmdbId": 299534,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Avengers: Endgame",
+      "year": 2019,
+      "latestYear": null,
+      "runtimeMinutes": 181,
+      "seasons": null,
+      "overview": "After Thanos’s devastating snap erases half of all life, the surviving Avengers assemble one last time to attempt an audacious gambit across time.",
+      "genres": [
+        "action",
+        "adventure",
+        "sci-fi",
+        "drama"
+      ],
+      "services": [
+        "disney"
+      ],
+      "posterPath": null,
+      "criticScore": 94,
+      "audienceScore": 90,
+      "certifiedFresh": true,
+      "imdbScore": 8.4,
+      "tmdbScore": 8.2,
+      "popularity": 375
+    },
+    {
+      "id": "movie-515042",
+      "tmdbId": 515042,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Free Solo",
+      "year": 2018,
+      "latestYear": null,
+      "runtimeMinutes": 100,
+      "seasons": null,
+      "overview": "Follows rock climber Alex Honnold as he prepares for and attempts the first-ever rope-free ascent of Yosemite’s sheer 3,000-foot El Capitan granite wall.",
+      "genres": [
+        "documentary",
+        "adventure",
+        "thriller"
+      ],
+      "services": [
+        "disney",
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 93,
+      "certifiedFresh": true,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 185
+    },
+    {
+      "id": "movie-798645",
+      "tmdbId": 798645,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Summer of Soul",
+      "year": 2021,
+      "latestYear": null,
+      "runtimeMinutes": 118,
+      "seasons": null,
+      "overview": "Restores lost footage from the legendary 1969 Harlem Cultural Festival, celebrating Black history, music, and joy during a pivotal American summer.",
+      "genres": [
+        "documentary",
+        "history"
+      ],
+      "services": [
+        "disney",
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 99,
+      "audienceScore": 97,
+      "certifiedFresh": false,
+      "imdbScore": 8,
+      "tmdbScore": 7.8,
+      "popularity": 155
+    },
+    {
+      "id": "series-136315",
+      "tmdbId": 136315,
+      "imdbId": null,
+      "type": "series",
+      "title": "The Bear",
+      "year": 2022,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 4,
+      "overview": "A world-class fine-dining chef returns to Chicago to run his late brother’s chaotic sandwich shop, battling debt, grief, and kitchen pressure.",
+      "genres": [
+        "drama",
+        "comedy"
+      ],
+      "services": [
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 96,
+      "audienceScore": 84,
+      "certifiedFresh": true,
+      "imdbScore": 8.6,
+      "tmdbScore": 8.4,
+      "popularity": 370
+    },
+    {
+      "id": "series-126308",
+      "tmdbId": 126308,
+      "imdbId": null,
+      "type": "series",
+      "title": "Shōgun",
+      "year": 2024,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 1,
+      "overview": "In feudal Japan at the dawn of a century-defining civil war, an English navigator washes ashore and becomes entangled in Lord Toranaga’s high-stakes political chess match.",
+      "genres": [
+        "drama",
+        "history",
+        "war",
+        "adventure"
+      ],
+      "services": [
+        "hulu",
+        "disney"
+      ],
+      "posterPath": null,
+      "criticScore": 99,
+      "audienceScore": 90,
+      "certifiedFresh": true,
+      "imdbScore": 8.7,
+      "tmdbScore": 8.5,
+      "popularity": 360
+    },
+    {
+      "id": "series-107113",
+      "tmdbId": 107113,
+      "imdbId": null,
+      "type": "series",
+      "title": "Only Murders in the Building",
+      "year": 2021,
+      "latestYear": 2024,
+      "runtimeMinutes": null,
+      "seasons": 4,
+      "overview": "Three strangers living in a storied Upper West Side apartment building bond over true crime—and launch their own podcast when a neighbor dies under suspicious circumstances.",
+      "genres": [
+        "comedy",
+        "mystery",
+        "crime"
+      ],
+      "services": [
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 97,
+      "audienceScore": 88,
+      "certifiedFresh": true,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 310
+    },
+    {
+      "id": "series-83631",
+      "tmdbId": 83631,
+      "imdbId": null,
+      "type": "series",
+      "title": "What We Do in the Shadows",
+      "year": 2019,
+      "latestYear": 2024,
+      "runtimeMinutes": null,
+      "seasons": 6,
+      "overview": "A mockumentary crew follows four centuries-old vampire roommates trying to survive mundane Staten Island life, house chores, and supernatural politics.",
+      "genres": [
+        "comedy",
+        "fantasy",
+        "horror"
+      ],
+      "services": [
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 96,
+      "audienceScore": 89,
+      "certifiedFresh": true,
+      "imdbScore": 8.6,
+      "tmdbScore": 8.4,
+      "popularity": 250
+    },
+    {
+      "id": "series-65495",
+      "tmdbId": 65495,
+      "imdbId": null,
+      "type": "series",
+      "title": "Atlanta",
+      "year": 2016,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 4,
+      "overview": "Two cousins navigate Atlanta’s surreal rap scene while juggling ambition, art, family, and the bizarre realities of modern American life.",
+      "genres": [
+        "comedy",
+        "drama"
+      ],
+      "services": [
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 86,
+      "certifiedFresh": true,
+      "imdbScore": 8.6,
+      "tmdbScore": 8.4,
+      "popularity": 200
+    },
+    {
+      "id": "series-121876",
+      "tmdbId": 121876,
+      "imdbId": null,
+      "type": "series",
+      "title": "Reservation Dogs",
+      "year": 2021,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 3,
+      "overview": "Four Indigenous teenagers in rural Oklahoma hustle, scheme, and look out for one another while dreaming of leaving for California in honor of their late friend.",
+      "genres": [
+        "comedy",
+        "drama"
+      ],
+      "services": [
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 99,
+      "audienceScore": 88,
+      "certifiedFresh": true,
+      "imdbScore": 8.2,
+      "tmdbScore": 8,
+      "popularity": 180
+    },
+    {
+      "id": "series-80752",
+      "tmdbId": 80752,
+      "imdbId": null,
+      "type": "series",
+      "title": "Abbott Elementary",
+      "year": 2021,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 4,
+      "overview": "A dedicated, endlessly resourceful group of teachers at an underfunded Philadelphia public school do everything they can to help their students thrive.",
+      "genres": [
+        "comedy"
+      ],
+      "services": [
+        "hulu",
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 99,
+      "audienceScore": 84,
+      "certifiedFresh": true,
+      "imdbScore": 8.2,
+      "tmdbScore": 8,
+      "popularity": 260
+    },
+    {
+      "id": "movie-615656",
+      "tmdbId": 615656,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Palm Springs",
+      "year": 2020,
+      "latestYear": null,
+      "runtimeMinutes": 90,
+      "seasons": null,
+      "overview": "Two reluctant wedding guests find themselves stuck reliving the same desert resort day over and over, forcing them to reckon with love and meaning.",
+      "genres": [
+        "comedy",
+        "romance",
+        "sci-fi"
+      ],
+      "services": [
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 94,
+      "audienceScore": 89,
+      "certifiedFresh": true,
+      "imdbScore": 7.4,
+      "tmdbScore": 7.2,
+      "popularity": 215
+    },
+    {
+      "id": "movie-766507",
+      "tmdbId": 766507,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Prey",
+      "year": 2022,
+      "latestYear": null,
+      "runtimeMinutes": 100,
+      "seasons": null,
+      "overview": "Set in the Comanche Nation 300 years ago, a fierce young hunter protects her tribe against a highly evolved alien predator stalking the plains.",
+      "genres": [
+        "action",
+        "sci-fi",
+        "thriller",
+        "horror"
+      ],
+      "services": [
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 94,
+      "audienceScore": 74,
+      "certifiedFresh": true,
+      "imdbScore": 7.1,
+      "tmdbScore": 6.9,
+      "popularity": 245
+    },
+    {
+      "id": "movie-545609",
+      "tmdbId": 545609,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Portrait of a Lady on Fire",
+      "year": 2019,
+      "latestYear": null,
+      "runtimeMinutes": 122,
+      "seasons": null,
+      "overview": "On an isolated Breton island in the late 18th century, a painter is commissioned to secretly paint a reluctant noblewoman’s wedding portrait.",
+      "genres": [
+        "drama",
+        "romance",
+        "history"
+      ],
+      "services": [
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 97,
+      "audienceScore": 92,
+      "certifiedFresh": true,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 185
+    },
+    {
+      "id": "movie-666277",
+      "tmdbId": 666277,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Past Lives",
+      "year": 2023,
+      "latestYear": null,
+      "runtimeMinutes": 106,
+      "seasons": null,
+      "overview": "Childhood sweethearts separated when one emigrates from South Korea reunite in New York twenty years later for one quiet, fateful week.",
+      "genres": [
+        "drama",
+        "romance"
+      ],
+      "services": [
+        "hulu",
+        "paramount"
+      ],
+      "posterPath": null,
+      "criticScore": 95,
+      "audienceScore": 84,
+      "certifiedFresh": true,
+      "imdbScore": 7.8,
+      "tmdbScore": 7.6,
+      "popularity": 220
+    },
+    {
+      "id": "movie-597208",
+      "tmdbId": 597208,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Anatomy of a Fall",
+      "year": 2023,
+      "latestYear": null,
+      "runtimeMinutes": 151,
+      "seasons": null,
+      "overview": "After a man plunges to his death from an alpine chalet, his novelist wife becomes the prime suspect in a gripping courtroom dissection of their marriage.",
+      "genres": [
+        "drama",
+        "thriller",
+        "mystery",
+        "crime"
+      ],
+      "services": [
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 96,
+      "audienceScore": 90,
+      "certifiedFresh": true,
+      "imdbScore": 7.7,
+      "tmdbScore": 7.5,
+      "popularity": 235
+    },
+    {
+      "id": "movie-581734",
+      "tmdbId": 581734,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Nomadland",
+      "year": 2020,
+      "latestYear": null,
+      "runtimeMinutes": 108,
+      "seasons": null,
+      "overview": "Following the economic collapse of a Nevada company town, a woman packs her van and sets out to explore life on the road as a modern-day nomad.",
+      "genres": [
+        "drama"
+      ],
+      "services": [
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 93,
+      "audienceScore": 82,
+      "certifiedFresh": false,
+      "imdbScore": 7.3,
+      "tmdbScore": 7.1,
+      "popularity": 170
+    },
+    {
+      "id": "movie-578",
+      "tmdbId": 578,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Jaws",
+      "year": 1975,
+      "latestYear": null,
+      "runtimeMinutes": 124,
+      "seasons": null,
+      "overview": "When a colossal great white shark terrorizes a summer beach town, a local sheriff, a marine biologist, and a grizzled fisherman set out to hunt it down.",
+      "genres": [
+        "thriller",
+        "adventure",
+        "horror"
+      ],
+      "services": [
+        "hulu",
+        "peacock"
+      ],
+      "posterPath": null,
+      "criticScore": 97,
+      "audienceScore": 90,
+      "certifiedFresh": true,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 260
+    },
+    {
+      "id": "series-95396",
+      "tmdbId": 95396,
+      "imdbId": null,
+      "type": "series",
+      "title": "Severance",
+      "year": 2022,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 2,
+      "overview": "Employees at a mysterious biotechnology firm undergo a surgical procedure separating their work memories from their personal lives—until an unsettling truth leaks across the divide.",
+      "genres": [
+        "sci-fi",
+        "thriller",
+        "mystery",
+        "drama"
+      ],
+      "services": [
+        "apple"
+      ],
+      "posterPath": null,
+      "criticScore": 96,
+      "audienceScore": 86,
+      "certifiedFresh": true,
+      "imdbScore": 8.7,
+      "tmdbScore": 8.5,
+      "popularity": 400
+    },
+    {
+      "id": "series-97546",
+      "tmdbId": 97546,
+      "imdbId": null,
+      "type": "series",
+      "title": "Ted Lasso",
+      "year": 2020,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 3,
+      "overview": "An endlessly optimistic American college football coach is hired to manage a struggling British soccer club despite knowing nothing about the sport.",
+      "genres": [
+        "comedy",
+        "drama"
+      ],
+      "services": [
+        "apple"
+      ],
+      "posterPath": null,
+      "criticScore": 90,
+      "audienceScore": 85,
+      "certifiedFresh": true,
+      "imdbScore": 8.8,
+      "tmdbScore": 8.6,
+      "popularity": 340
+    },
+    {
+      "id": "series-95480",
+      "tmdbId": 95480,
+      "imdbId": null,
+      "type": "series",
+      "title": "Slow Horses",
+      "year": 2022,
+      "latestYear": 2024,
+      "runtimeMinutes": null,
+      "seasons": 4,
+      "overview": "A dysfunctional team of MI5 rejects banished to Slough House—led by the brilliantly abrasive Jackson Lamb—keeps stumbling into Britain’s biggest espionage crises.",
+      "genres": [
+        "thriller",
+        "drama",
+        "crime",
+        "comedy"
+      ],
+      "services": [
+        "apple"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 92,
+      "certifiedFresh": true,
+      "imdbScore": 8.3,
+      "tmdbScore": 8.1,
+      "popularity": 295
+    },
+    {
+      "id": "series-125988",
+      "tmdbId": 125988,
+      "imdbId": null,
+      "type": "series",
+      "title": "Silo",
+      "year": 2023,
+      "latestYear": 2024,
+      "runtimeMinutes": null,
+      "seasons": 2,
+      "overview": "In a ruined future where ten thousand survivors live inside a mile-deep underground silo, an engineer begins questioning the deadly rules meant to keep them safe.",
+      "genres": [
+        "sci-fi",
+        "drama",
+        "mystery",
+        "thriller"
+      ],
+      "services": [
+        "apple"
+      ],
+      "posterPath": null,
+      "criticScore": 90,
+      "audienceScore": 79,
+      "certifiedFresh": true,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 315
+    },
+    {
+      "id": "series-113988",
+      "tmdbId": 113988,
+      "imdbId": null,
+      "type": "series",
+      "title": "Shrinking",
+      "year": 2023,
+      "latestYear": 2024,
+      "runtimeMinutes": null,
+      "seasons": 2,
+      "overview": "A grieving therapist starts breaking every rule in the book by telling his clients bluntly what he thinks—sparking messy, hilarious breakthroughs for everyone, including himself.",
+      "genres": [
+        "comedy",
+        "drama"
+      ],
+      "services": [
+        "apple"
+      ],
+      "posterPath": null,
+      "criticScore": 94,
+      "audienceScore": 88,
+      "certifiedFresh": true,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 275
+    },
+    {
+      "id": "series-87917",
+      "tmdbId": 87917,
+      "imdbId": null,
+      "type": "series",
+      "title": "For All Mankind",
+      "year": 2019,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 4,
+      "overview": "In an alternate history where the Soviet Union lands on the Moon first, the global space race never ends—pushing NASA astronauts across decades to Mars and beyond.",
+      "genres": [
+        "sci-fi",
+        "drama",
+        "history",
+        "adventure"
+      ],
+      "services": [
+        "apple"
+      ],
+      "posterPath": null,
+      "criticScore": 92,
+      "audienceScore": 85,
+      "certifiedFresh": true,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 240
+    },
+    {
+      "id": "series-121690",
+      "tmdbId": 121690,
+      "imdbId": null,
+      "type": "series",
+      "title": "Pachinko",
+      "year": 2022,
+      "latestYear": 2024,
+      "runtimeMinutes": null,
+      "seasons": 2,
+      "overview": "Spanning four generations between Korea, Japan, and America, an intimate saga chronicles forbidden love, exile, resilience, and the quiet sacrifices of an immigrant family.",
+      "genres": [
+        "drama",
+        "history",
+        "romance"
+      ],
+      "services": [
+        "apple"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 86,
+      "certifiedFresh": true,
+      "imdbScore": 8.3,
+      "tmdbScore": 8.1,
+      "popularity": 195
+    },
+    {
+      "id": "series-111110",
+      "tmdbId": 111110,
+      "imdbId": null,
+      "type": "series",
+      "title": "Bad Sisters",
+      "year": 2022,
+      "latestYear": 2024,
+      "runtimeMinutes": null,
+      "seasons": 2,
+      "overview": "When the monstrous brother-in-law of five tight-knit Dublin sisters turns up dead, two desperate life-insurance investigators start poking into the family’s alibis.",
+      "genres": [
+        "comedy",
+        "drama",
+        "thriller",
+        "mystery"
+      ],
+      "services": [
+        "apple"
+      ],
+      "posterPath": null,
+      "criticScore": 93,
+      "audienceScore": 84,
+      "certifiedFresh": true,
+      "imdbScore": 8.3,
+      "tmdbScore": 8.1,
+      "popularity": 210
+    },
+    {
+      "id": "movie-776503",
+      "tmdbId": 776503,
+      "imdbId": null,
+      "type": "movie",
+      "title": "CODA",
+      "year": 2021,
+      "latestYear": null,
+      "runtimeMinutes": 111,
+      "seasons": null,
+      "overview": "As the only hearing member of a deaf fishing family in Massachusetts, teenager Ruby is torn between keeping her family’s business afloat and pursuing her love of singing.",
+      "genres": [
+        "drama",
+        "comedy",
+        "family"
+      ],
+      "services": [
+        "apple"
+      ],
+      "posterPath": null,
+      "criticScore": 94,
+      "audienceScore": 91,
+      "certifiedFresh": true,
+      "imdbScore": 8,
+      "tmdbScore": 7.8,
+      "popularity": 215
+    },
+    {
+      "id": "movie-466420",
+      "tmdbId": 466420,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Killers of the Flower Moon",
+      "year": 2023,
+      "latestYear": null,
+      "runtimeMinutes": 206,
+      "seasons": null,
+      "overview": "In 1920s Oklahoma, oil wealth brings sinister outsiders to the Osage Nation, sparking a devastating web of greed, betrayal, and systematic murder.",
+      "genres": [
+        "crime",
+        "drama",
+        "history",
+        "thriller"
+      ],
+      "services": [
+        "apple"
+      ],
+      "posterPath": null,
+      "criticScore": 93,
+      "audienceScore": 84,
+      "certifiedFresh": true,
+      "imdbScore": 7.6,
+      "tmdbScore": 7.4,
+      "popularity": 265
+    },
+    {
+      "id": "movie-441130",
+      "tmdbId": 441130,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Wolfwalkers",
+      "year": 2020,
+      "latestYear": null,
+      "runtimeMinutes": 103,
+      "seasons": null,
+      "overview": "In 17th-century Ireland, a young apprentice hunter befriends a free-spirited girl from a mythical tribe rumored to transform into wolves by night.",
+      "genres": [
+        "animation",
+        "fantasy",
+        "adventure",
+        "family"
+      ],
+      "services": [
+        "apple"
+      ],
+      "posterPath": null,
+      "criticScore": 99,
+      "audienceScore": 93,
+      "certifiedFresh": true,
+      "imdbScore": 8,
+      "tmdbScore": 7.8,
+      "popularity": 180
+    },
+    {
+      "id": "movie-589754",
+      "tmdbId": 589754,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Cha Cha Real Smooth",
+      "year": 2022,
+      "latestYear": null,
+      "runtimeMinutes": 107,
+      "seasons": null,
+      "overview": "Fresh out of college and stuck back home in New Jersey, a warmhearted bar mitzvah party starter forms a tender friendship with a young mother and her autistic daughter.",
+      "genres": [
+        "comedy",
+        "drama",
+        "romance"
+      ],
+      "services": [
+        "apple"
+      ],
+      "posterPath": null,
+      "criticScore": 85,
+      "audienceScore": 83,
+      "certifiedFresh": false,
+      "imdbScore": 7.3,
+      "tmdbScore": 7.1,
+      "popularity": 165
+    },
+    {
+      "id": "movie-934433",
+      "tmdbId": 934433,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Still: A Michael J. Fox Movie",
+      "year": 2023,
+      "latestYear": null,
+      "runtimeMinutes": 95,
+      "seasons": null,
+      "overview": "Blending archival footage with candid interviews, Michael J. Fox recounts his meteoric 1980s stardom and his decades of humor and grace living with Parkinson’s disease.",
+      "genres": [
+        "documentary",
+        "drama"
+      ],
+      "services": [
+        "apple"
+      ],
+      "posterPath": null,
+      "criticScore": 99,
+      "audienceScore": 96,
+      "certifiedFresh": false,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 150
+    },
+    {
+      "id": "series-120089",
+      "tmdbId": 120089,
+      "imdbId": null,
+      "type": "series",
+      "title": "Poker Face",
+      "year": 2023,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 2,
+      "overview": "Blessed with an uncanny ability to tell when anyone is lying, casino worker Charlie Cale hits the road in her Plymouth Barracuda and solves strange crimes at every stop.",
+      "genres": [
+        "mystery",
+        "crime",
+        "comedy",
+        "thriller"
+      ],
+      "services": [
+        "peacock"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 82,
+      "certifiedFresh": true,
+      "imdbScore": 7.9,
+      "tmdbScore": 7.7,
+      "popularity": 245
+    },
+    {
+      "id": "series-2316",
+      "tmdbId": 2316,
+      "imdbId": null,
+      "type": "series",
+      "title": "The Office",
+      "year": 2005,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 9,
+      "overview": "A mockumentary crew captures the petty rivalries, awkward romances, and absurd daily routines of the employees at Dunder Mifflin’s Scranton paper branch.",
+      "genres": [
+        "comedy"
+      ],
+      "services": [
+        "peacock"
+      ],
+      "posterPath": null,
+      "criticScore": 81,
+      "audienceScore": 90,
+      "certifiedFresh": false,
+      "imdbScore": 9,
+      "tmdbScore": 8.8,
+      "popularity": 390
+    },
+    {
+      "id": "series-8592",
+      "tmdbId": 8592,
+      "imdbId": null,
+      "type": "series",
+      "title": "Parks and Recreation",
+      "year": 2009,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 7,
+      "overview": "Relentlessly enthusiastic mid-level bureaucrat Leslie Knope rallies her quirky Indiana coworkers to turn an abandoned pit into a community park—and aim much higher.",
+      "genres": [
+        "comedy"
+      ],
+      "services": [
+        "peacock"
+      ],
+      "posterPath": null,
+      "criticScore": 93,
+      "audienceScore": 92,
+      "certifiedFresh": true,
+      "imdbScore": 8.6,
+      "tmdbScore": 8.4,
+      "popularity": 280
+    },
+    {
+      "id": "series-48891",
+      "tmdbId": 48891,
+      "imdbId": null,
+      "type": "series",
+      "title": "Brooklyn Nine-Nine",
+      "year": 2013,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 8,
+      "overview": "Immature yet brilliant detective Jake Peralta clashes with his deadpan new precinct captain while bonding with an endearing squad of NYPD misfits.",
+      "genres": [
+        "comedy",
+        "crime"
+      ],
+      "services": [
+        "peacock",
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 95,
+      "audienceScore": 89,
+      "certifiedFresh": true,
+      "imdbScore": 8.4,
+      "tmdbScore": 8.2,
+      "popularity": 290
+    },
+    {
+      "id": "series-124834",
+      "tmdbId": 124834,
+      "imdbId": null,
+      "type": "series",
+      "title": "The Day of the Jackal",
+      "year": 2024,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 1,
+      "overview": "An unrivaled, chameleon-like lone assassin meets his match in a tenacious British intelligence officer who tracks him in a relentless cat-and-mouse chase across Europe.",
+      "genres": [
+        "thriller",
+        "action",
+        "crime",
+        "drama"
+      ],
+      "services": [
+        "peacock"
+      ],
+      "posterPath": null,
+      "criticScore": 85,
+      "audienceScore": 87,
+      "certifiedFresh": true,
+      "imdbScore": 8.2,
+      "tmdbScore": 8,
+      "popularity": 310
+    },
+    {
+      "id": "series-202250",
+      "tmdbId": 202250,
+      "imdbId": null,
+      "type": "series",
+      "title": "Traitors (US)",
+      "year": 2023,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 3,
+      "overview": "Inside a remote Scottish Highland castle, celebrity contestants complete missions to build a prize pot while covertly hunting down the hidden traitors among them.",
+      "genres": [
+        "mystery",
+        "thriller"
+      ],
+      "services": [
+        "peacock"
+      ],
+      "posterPath": null,
+      "criticScore": 91,
+      "audienceScore": 80,
+      "certifiedFresh": true,
+      "imdbScore": 7.8,
+      "tmdbScore": 7.6,
+      "popularity": 220
+    },
+    {
+      "id": "movie-872585",
+      "tmdbId": 872585,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Oppenheimer",
+      "year": 2023,
+      "latestYear": null,
+      "runtimeMinutes": 180,
+      "seasons": null,
+      "overview": "Physicist J. Robert Oppenheimer leads the top-secret Manhattan Project to build the atomic bomb, forever altering history and haunting his own conscience.",
+      "genres": [
+        "drama",
+        "history",
+        "thriller"
+      ],
+      "services": [
+        "peacock",
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 93,
+      "audienceScore": 91,
+      "certifiedFresh": true,
+      "imdbScore": 8.3,
+      "tmdbScore": 8.1,
+      "popularity": 410
+    },
+    {
+      "id": "movie-329",
+      "tmdbId": 329,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Jurassic Park",
+      "year": 1993,
+      "latestYear": null,
+      "runtimeMinutes": 127,
+      "seasons": null,
+      "overview": "A wealthy entrepreneur invites paleontologists to preview an island theme park populated with cloned dinosaurs—until a sabotage knocks out the security grid.",
+      "genres": [
+        "adventure",
+        "sci-fi",
+        "thriller",
+        "action"
+      ],
+      "services": [
+        "peacock"
+      ],
+      "posterPath": null,
+      "criticScore": 91,
+      "audienceScore": 91,
+      "certifiedFresh": true,
+      "imdbScore": 8.2,
+      "tmdbScore": 8,
+      "popularity": 315
+    },
+    {
+      "id": "movie-68726",
+      "tmdbId": 68726,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Pacific Rim",
+      "year": 2013,
+      "latestYear": null,
+      "runtimeMinutes": 131,
+      "seasons": null,
+      "overview": "As monstrous sea creatures rise from an interdimensional rift, humanity pilots towering two-mind-linked robots in a last stand for survival.",
+      "genres": [
+        "action",
+        "sci-fi",
+        "adventure"
+      ],
+      "services": [
+        "peacock",
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 72,
+      "audienceScore": 77,
+      "certifiedFresh": false,
+      "imdbScore": 6.9,
+      "tmdbScore": 6.7,
+      "popularity": 200
+    },
+    {
+      "id": "movie-381284",
+      "tmdbId": 381284,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Hidden Figures",
+      "year": 2016,
+      "latestYear": null,
+      "runtimeMinutes": 127,
+      "seasons": null,
+      "overview": "The inspiring true story of three brilliant Black female mathematicians at NASA whose vital calculations propelled astronaut John Glenn into orbit.",
+      "genres": [
+        "drama",
+        "history"
+      ],
+      "services": [
+        "disney",
+        "peacock"
+      ],
+      "posterPath": null,
+      "criticScore": 93,
+      "audienceScore": 93,
+      "certifiedFresh": true,
+      "imdbScore": 7.8,
+      "tmdbScore": 7.6,
+      "popularity": 230
+    },
+    {
+      "id": "movie-502356",
+      "tmdbId": 502356,
+      "imdbId": null,
+      "type": "movie",
+      "title": "The Super Mario Bros. Movie",
+      "year": 2023,
+      "latestYear": null,
+      "runtimeMinutes": 92,
+      "seasons": null,
+      "overview": "Brooklyn plumbers Mario and Luigi are transported through a mysterious pipe into the Mushroom Kingdom, where Mario teams up with Princess Peach to stop Bowser.",
+      "genres": [
+        "animation",
+        "adventure",
+        "comedy",
+        "family",
+        "fantasy"
+      ],
+      "services": [
+        "peacock",
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 59,
+      "audienceScore": 95,
+      "certifiedFresh": false,
+      "imdbScore": 7,
+      "tmdbScore": 6.8,
+      "popularity": 340
+    },
+    {
+      "id": "movie-105",
+      "tmdbId": 105,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Back to the Future",
+      "year": 1985,
+      "latestYear": null,
+      "runtimeMinutes": 116,
+      "seasons": null,
+      "overview": "Teenager Marty McFly is accidentally sent thirty years into the past in a time-traveling DeLorean and must ensure his parents fall in love to save his own existence.",
+      "genres": [
+        "adventure",
+        "comedy",
+        "sci-fi",
+        "family"
+      ],
+      "services": [
+        "peacock",
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 93,
+      "audienceScore": 95,
+      "certifiedFresh": true,
+      "imdbScore": 8.5,
+      "tmdbScore": 8.3,
+      "popularity": 300
+    },
+    {
+      "id": "movie-762504",
+      "tmdbId": 762504,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Nope",
+      "year": 2022,
+      "latestYear": null,
+      "runtimeMinutes": 130,
+      "seasons": null,
+      "overview": "Siblings running a Hollywood horse ranch in a lonely California gulch attempt to capture unmistakable video proof of an uncanny presence hiding in the clouds.",
+      "genres": [
+        "horror",
+        "sci-fi",
+        "mystery",
+        "thriller"
+      ],
+      "services": [
+        "peacock"
+      ],
+      "posterPath": null,
+      "criticScore": 83,
+      "audienceScore": 69,
+      "certifiedFresh": false,
+      "imdbScore": 6.8,
+      "tmdbScore": 6.6,
+      "popularity": 210
+    },
+    {
+      "id": "series-117488",
+      "tmdbId": 117488,
+      "imdbId": null,
+      "type": "series",
+      "title": "Yellowjackets",
+      "year": 2021,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 3,
+      "overview": "A wildly talented girls’ high school soccer team survives a plane crash deep in the remote northern wilderness—and carries dark secrets into adulthood twenty-five years later.",
+      "genres": [
+        "thriller",
+        "drama",
+        "mystery",
+        "horror"
+      ],
+      "services": [
+        "paramount",
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 93,
+      "audienceScore": 76,
+      "certifiedFresh": true,
+      "imdbScore": 7.8,
+      "tmdbScore": 7.6,
+      "popularity": 275
+    },
+    {
+      "id": "series-103516",
+      "tmdbId": 103516,
+      "imdbId": null,
+      "type": "series",
+      "title": "Star Trek: Strange New Worlds",
+      "year": 2022,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 3,
+      "overview": "Captain Christopher Pike, Science Officer Spock, and Number One pilot the USS Enterprise on episodic voyages of wonder across uncharted corners of the galaxy.",
+      "genres": [
+        "sci-fi",
+        "adventure",
+        "action",
+        "drama"
+      ],
+      "services": [
+        "paramount"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 82,
+      "certifiedFresh": true,
+      "imdbScore": 8.3,
+      "tmdbScore": 8.1,
+      "popularity": 250
+    },
+    {
+      "id": "series-157741",
+      "tmdbId": 157741,
+      "imdbId": null,
+      "type": "series",
+      "title": "1923",
+      "year": 2022,
+      "latestYear": 2025,
+      "runtimeMinutes": null,
+      "seasons": 2,
+      "overview": "Facing historic drought, pandemic, Prohibition, and ruthless land barons, a new generation of the Dutton family fights to preserve their Montana ranch.",
+      "genres": [
+        "drama",
+        "history",
+        "adventure"
+      ],
+      "services": [
+        "paramount"
+      ],
+      "posterPath": null,
+      "criticScore": 90,
+      "audienceScore": 74,
+      "certifiedFresh": true,
+      "imdbScore": 8.3,
+      "tmdbScore": 8.1,
+      "popularity": 285
+    },
+    {
+      "id": "series-246",
+      "tmdbId": 246,
+      "imdbId": null,
+      "type": "series",
+      "title": "Avatar: The Last Airbender",
+      "year": 2005,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 3,
+      "overview": "Awakening after a century frozen in ice, a young Airbender must master all four elements with his friends to end the Fire Nation’s brutal war.",
+      "genres": [
+        "animation",
+        "action",
+        "adventure",
+        "fantasy",
+        "family"
+      ],
+      "services": [
+        "paramount",
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 100,
+      "audienceScore": 98,
+      "certifiedFresh": true,
+      "imdbScore": 9.3,
+      "tmdbScore": 9.1,
+      "popularity": 330
+    },
+    {
+      "id": "series-86831",
+      "tmdbId": 86831,
+      "imdbId": null,
+      "type": "series",
+      "title": "Evil",
+      "year": 2019,
+      "latestYear": 2024,
+      "runtimeMinutes": null,
+      "seasons": 4,
+      "overview": "A skeptical forensic psychologist joins a priest-in-training and a pragmatic contractor to investigate supposed miracles, demonic possessions, and haunting phenomena.",
+      "genres": [
+        "horror",
+        "mystery",
+        "thriller",
+        "drama"
+      ],
+      "services": [
+        "paramount"
+      ],
+      "posterPath": null,
+      "criticScore": 96,
+      "audienceScore": 84,
+      "certifiedFresh": true,
+      "imdbScore": 7.8,
+      "tmdbScore": 7.6,
+      "popularity": 215
+    },
+    {
+      "id": "movie-361743",
+      "tmdbId": 361743,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Top Gun: Maverick",
+      "year": 2022,
+      "latestYear": null,
+      "runtimeMinutes": 131,
+      "seasons": null,
+      "overview": "After more than thirty years as one of the Navy’s top aviators, Pete “Maverick” Mitchell returns to train a detachment of elite graduates for an impossible mission.",
+      "genres": [
+        "action",
+        "drama",
+        "adventure"
+      ],
+      "services": [
+        "paramount",
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 96,
+      "audienceScore": 99,
+      "certifiedFresh": true,
+      "imdbScore": 8.2,
+      "tmdbScore": 8,
+      "popularity": 390
+    },
+    {
+      "id": "movie-329865",
+      "tmdbId": 329865,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Arrival",
+      "year": 2016,
+      "latestYear": null,
+      "runtimeMinutes": 116,
+      "seasons": null,
+      "overview": "When twelve colossal alien spacecraft touch down around the globe, a linguist is recruited to decipher their language before nervous nations trigger war.",
+      "genres": [
+        "sci-fi",
+        "drama",
+        "mystery"
+      ],
+      "services": [
+        "paramount",
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 94,
+      "audienceScore": 82,
+      "certifiedFresh": true,
+      "imdbScore": 7.9,
+      "tmdbScore": 7.7,
+      "popularity": 270
+    },
+    {
+      "id": "movie-447332",
+      "tmdbId": 447332,
+      "imdbId": null,
+      "type": "movie",
+      "title": "A Quiet Place",
+      "year": 2018,
+      "latestYear": null,
+      "runtimeMinutes": 90,
+      "seasons": null,
+      "overview": "In a post-apocalyptic world stalked by blind extraterrestrial predators that hunt by sound, a tight-knit family must live and raise their children in complete silence.",
+      "genres": [
+        "horror",
+        "sci-fi",
+        "thriller",
+        "drama"
+      ],
+      "services": [
+        "paramount",
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 96,
+      "audienceScore": 83,
+      "certifiedFresh": true,
+      "imdbScore": 7.5,
+      "tmdbScore": 7.3,
+      "popularity": 255
+    },
+    {
+      "id": "movie-353081",
+      "tmdbId": 353081,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Mission: Impossible – Fallout",
+      "year": 2018,
+      "latestYear": null,
+      "runtimeMinutes": 147,
+      "seasons": null,
+      "overview": "When a mission to recover stolen plutonium goes sideways, Ethan Hunt and his IMF team race against time while tracked by a relentless CIA assassin.",
+      "genres": [
+        "action",
+        "adventure",
+        "thriller"
+      ],
+      "services": [
+        "paramount",
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 88,
+      "certifiedFresh": true,
+      "imdbScore": 7.7,
+      "tmdbScore": 7.5,
+      "popularity": 265
+    },
+    {
+      "id": "movie-37165",
+      "tmdbId": 37165,
+      "imdbId": null,
+      "type": "movie",
+      "title": "The Truman Show",
+      "year": 1998,
+      "latestYear": null,
+      "runtimeMinutes": 103,
+      "seasons": null,
+      "overview": "An unsuspecting insurance salesman begins noticing cracks in his idyllic coastal town—unaware his entire life has been broadcast 24/7 as the world’s biggest reality show.",
+      "genres": [
+        "comedy",
+        "drama",
+        "sci-fi"
+      ],
+      "services": [
+        "paramount",
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 94,
+      "audienceScore": 89,
+      "certifiedFresh": true,
+      "imdbScore": 8.2,
+      "tmdbScore": 8,
+      "popularity": 285
+    },
+    {
+      "id": "movie-13",
+      "tmdbId": 13,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Forrest Gump",
+      "year": 1994,
+      "latestYear": null,
+      "runtimeMinutes": 142,
+      "seasons": null,
+      "overview": "Through kindness, grit, and serendipity, a big-hearted Alabama man unwittingly crosses paths with defining moments of late-20th-century American history.",
+      "genres": [
+        "drama",
+        "comedy",
+        "romance",
+        "history"
+      ],
+      "services": [
+        "paramount",
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 75,
+      "audienceScore": 95,
+      "certifiedFresh": false,
+      "imdbScore": 8.8,
+      "tmdbScore": 8.6,
+      "popularity": 330
+    },
+    {
+      "id": "movie-6977",
+      "tmdbId": 6977,
+      "imdbId": null,
+      "type": "movie",
+      "title": "No Country for Old Men",
+      "year": 2007,
+      "latestYear": null,
+      "runtimeMinutes": 122,
+      "seasons": null,
+      "overview": "A Texas hunter stumbles upon a suitcase full of drug money in the desert, setting off a chilling pursuit by an unstoppable, coin-flipping hitman.",
+      "genres": [
+        "crime",
+        "thriller",
+        "drama"
+      ],
+      "services": [
+        "paramount",
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 93,
+      "audienceScore": 86,
+      "certifiedFresh": true,
+      "imdbScore": 8.2,
+      "tmdbScore": 8,
+      "popularity": 250
+    },
+    {
+      "id": "movie-493529",
+      "tmdbId": 493529,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Dungeons & Dragons: Honor Among Thieves",
+      "year": 2023,
+      "latestYear": null,
+      "runtimeMinutes": 134,
+      "seasons": null,
+      "overview": "A charming bard and a band of unlikely misfits pull off an epic heist to retrieve a lost relic, only to stumble into a far deadlier plot.",
+      "genres": [
+        "adventure",
+        "fantasy",
+        "comedy",
+        "action"
+      ],
+      "services": [
+        "paramount",
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 91,
+      "audienceScore": 93,
+      "certifiedFresh": true,
+      "imdbScore": 7.2,
+      "tmdbScore": 7,
+      "popularity": 240
+    },
+    {
+      "id": "movie-118340",
+      "tmdbId": 118340,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Guardians of the Galaxy",
+      "year": 2014,
+      "latestYear": null,
+      "runtimeMinutes": 121,
+      "seasons": null,
+      "overview": "A brash space outlaw bands together with four eccentric intergalactic misfits to keep a mysterious orb out of a fanatical warlord’s hands.",
+      "genres": [
+        "action",
+        "sci-fi",
+        "adventure",
+        "comedy"
+      ],
+      "services": [
+        "disney"
+      ],
+      "posterPath": null,
+      "criticScore": 92,
+      "audienceScore": 92,
+      "certifiedFresh": true,
+      "imdbScore": 8,
+      "tmdbScore": 7.8,
+      "popularity": 295
+    },
+    {
+      "id": "movie-313369",
+      "tmdbId": 313369,
+      "imdbId": null,
+      "type": "movie",
+      "title": "La La Land",
+      "year": 2016,
+      "latestYear": null,
+      "runtimeMinutes": 128,
+      "seasons": null,
+      "overview": "In Los Angeles, an aspiring actress and a devoted jazz pianist fall deeply in love while trying to reconcile their soaring artistic dreams with reality.",
+      "genres": [
+        "romance",
+        "drama",
+        "comedy"
+      ],
+      "services": [
+        "netflix",
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 91,
+      "audienceScore": 81,
+      "certifiedFresh": true,
+      "imdbScore": 8,
+      "tmdbScore": 7.8,
+      "popularity": 265
+    },
+    {
+      "id": "movie-120467",
+      "tmdbId": 120467,
+      "imdbId": null,
+      "type": "movie",
+      "title": "The Grand Budapest Hotel",
+      "year": 2014,
+      "latestYear": null,
+      "runtimeMinutes": 100,
+      "seasons": null,
+      "overview": "At a famous European ski resort between the wars, a suave hotel concierge and his loyal lobby boy become embroiled in the theft of a priceless Renaissance painting.",
+      "genres": [
+        "comedy",
+        "drama",
+        "adventure",
+        "crime"
+      ],
+      "services": [
+        "hulu",
+        "disney"
+      ],
+      "posterPath": null,
+      "criticScore": 92,
+      "audienceScore": 86,
+      "certifiedFresh": true,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 245
+    },
+    {
+      "id": "movie-490132",
+      "tmdbId": 490132,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Green Book",
+      "year": 2018,
+      "latestYear": null,
+      "runtimeMinutes": 130,
+      "seasons": null,
+      "overview": "In 1962, a working-class Bronx bouncer is hired to drive an acclaimed Black classical pianist on a concert tour through the segregated American South.",
+      "genres": [
+        "drama",
+        "comedy",
+        "history"
+      ],
+      "services": [
+        "prime",
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 77,
+      "audienceScore": 91,
+      "certifiedFresh": false,
+      "imdbScore": 8.2,
+      "tmdbScore": 8,
+      "popularity": 235
+    },
+    {
+      "id": "movie-522931",
+      "tmdbId": 522931,
+      "imdbId": null,
+      "type": "movie",
+      "title": "My Octopus Teacher",
+      "year": 2020,
+      "latestYear": null,
+      "runtimeMinutes": 85,
+      "seasons": null,
+      "overview": "A burnt-out filmmaker free-diving in a chilly South African kelp forest forms an extraordinary year-long bond with a remarkably clever wild octopus.",
+      "genres": [
+        "documentary",
+        "family"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": 93,
+      "audienceScore": 91,
+      "certifiedFresh": false,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 170
+    },
+    {
+      "id": "movie-424",
+      "tmdbId": 424,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Schindler’s List",
+      "year": 1993,
+      "latestYear": null,
+      "runtimeMinutes": 195,
+      "seasons": null,
+      "overview": "In German-occupied Poland during World War II, industrialist Oskar Schindler gradually becomes driven to save his Jewish workforce from the Holocaust.",
+      "genres": [
+        "drama",
+        "history",
+        "war"
+      ],
+      "services": [
+        "peacock",
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 97,
+      "certifiedFresh": true,
+      "imdbScore": 9,
+      "tmdbScore": 8.8,
+      "popularity": 275
+    },
+    {
+      "id": "movie-857",
+      "tmdbId": 857,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Saving Private Ryan",
+      "year": 1998,
+      "latestYear": null,
+      "runtimeMinutes": 169,
+      "seasons": null,
+      "overview": "Following the Normandy landings, a squad of US Army Rangers ventures deep behind enemy lines to locate and bring home a paratrooper whose brothers were killed in action.",
+      "genres": [
+        "war",
+        "drama",
+        "action",
+        "history"
+      ],
+      "services": [
+        "paramount",
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 94,
+      "audienceScore": 95,
+      "certifiedFresh": true,
+      "imdbScore": 8.6,
+      "tmdbScore": 8.4,
+      "popularity": 280
+    },
+    {
+      "id": "movie-372058",
+      "tmdbId": 372058,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Your Name.",
+      "year": 2016,
+      "latestYear": null,
+      "runtimeMinutes": 106,
+      "seasons": null,
+      "overview": "Two teenagers living worlds apart in Tokyo and rural Japan mysteriously begin swapping bodies in their dreams—and race to meet before disaster strikes.",
+      "genres": [
+        "animation",
+        "romance",
+        "drama",
+        "fantasy"
+      ],
+      "services": [
+        "hulu",
+        "prime"
+      ],
+      "posterPath": null,
+      "criticScore": 98,
+      "audienceScore": 94,
+      "certifiedFresh": true,
+      "imdbScore": 8.4,
+      "tmdbScore": 8.2,
+      "popularity": 240
+    },
+    {
+      "id": "movie-550",
+      "tmdbId": 550,
+      "imdbId": null,
+      "type": "movie",
+      "title": "Fight Club",
+      "year": 1999,
+      "latestYear": null,
+      "runtimeMinutes": 139,
+      "seasons": null,
+      "overview": "An insomniac office worker and a charismatic soap maker form an underground fight club that spirals into something far more anarchic.",
+      "genres": [
+        "drama",
+        "thriller"
+      ],
+      "services": [
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 80,
+      "audienceScore": 96,
+      "certifiedFresh": false,
+      "imdbScore": 8.8,
+      "tmdbScore": 8.6,
+      "popularity": 305
+    },
+    {
+      "id": "series-219246",
+      "tmdbId": 219246,
+      "imdbId": null,
+      "type": "series",
+      "title": "When Life Gives You Tangerines",
+      "year": 2025,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 1,
+      "overview": "Across changing decades on Jeju Island, a spirited rebel and a steadfast, quiet partner weather poverty, loss, and quiet triumphs together.",
+      "genres": [
+        "drama",
+        "romance",
+        "history"
+      ],
+      "services": [
+        "netflix"
+      ],
+      "posterPath": null,
+      "criticScore": null,
+      "audienceScore": 95,
+      "certifiedFresh": false,
+      "imdbScore": 8.9,
+      "tmdbScore": 8.7,
+      "popularity": 210
+    },
+    {
+      "id": "series-247718",
+      "tmdbId": 247718,
+      "imdbId": null,
+      "type": "series",
+      "title": "MobLand",
+      "year": 2025,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 1,
+      "overview": "Two rival London crime families clash as a loyal fixer races to protect his patrons when an escalating turf war threatens to consume everyone.",
+      "genres": [
+        "crime",
+        "drama",
+        "thriller"
+      ],
+      "services": [
+        "paramount"
+      ],
+      "posterPath": null,
+      "criticScore": 78,
+      "audienceScore": null,
+      "certifiedFresh": false,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 225
+    },
+    {
+      "id": "movie-1290280",
+      "tmdbId": 1290280,
+      "imdbId": null,
+      "type": "movie",
+      "title": "The Gorge",
+      "year": 2025,
+      "latestYear": null,
+      "runtimeMinutes": 127,
+      "seasons": null,
+      "overview": "Two elite operatives stationed in watchtowers on opposite sides of a classified chasm bond from afar while guarding an ancient secret lurking below.",
+      "genres": [
+        "action",
+        "sci-fi",
+        "thriller",
+        "romance",
+        "horror"
+      ],
+      "services": [
+        "apple"
+      ],
+      "posterPath": null,
+      "criticScore": 63,
+      "audienceScore": 76,
+      "certifiedFresh": false,
+      "imdbScore": 6.8,
+      "tmdbScore": 6.6,
+      "popularity": 290
+    },
+    {
+      "id": "series-250307",
+      "tmdbId": 250307,
+      "imdbId": null,
+      "type": "series",
+      "title": "The Pitt",
+      "year": 2025,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 1,
+      "overview": "Every hour of a single grueling fifteen-hour shift inside a Pittsburgh emergency room unfolds in real time as frontline doctors juggle relentless trauma and hospital politics.",
+      "genres": [
+        "drama"
+      ],
+      "services": [
+        "max"
+      ],
+      "posterPath": null,
+      "criticScore": 95,
+      "audienceScore": 88,
+      "certifiedFresh": true,
+      "imdbScore": 8.9,
+      "tmdbScore": 8.7,
+      "popularity": 355
+    },
+    {
+      "id": "series-226637",
+      "tmdbId": 226637,
+      "imdbId": null,
+      "type": "series",
+      "title": "Paradise",
+      "year": 2025,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 1,
+      "overview": "Inside a tranquil, tightly guarded community of the world’s most prominent figures, a shocking assassination triggers a Secret Service investigation that upends everything.",
+      "genres": [
+        "thriller",
+        "mystery",
+        "sci-fi",
+        "drama"
+      ],
+      "services": [
+        "hulu"
+      ],
+      "posterPath": null,
+      "criticScore": 82,
+      "audienceScore": 85,
+      "certifiedFresh": false,
+      "imdbScore": 8,
+      "tmdbScore": 7.8,
+      "popularity": 295
+    },
+    {
+      "id": "series-241554",
+      "tmdbId": 241554,
+      "imdbId": null,
+      "type": "series",
+      "title": "The Studio",
+      "year": 2025,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 1,
+      "overview": "Newly installed as head of a storied Hollywood movie studio, a cinephile executive frantically tries to keep artistic prestige alive amid corporate chaos and fragile egos.",
+      "genres": [
+        "comedy",
+        "drama"
+      ],
+      "services": [
+        "apple"
+      ],
+      "posterPath": null,
+      "criticScore": 95,
+      "audienceScore": 79,
+      "certifiedFresh": true,
+      "imdbScore": 8.1,
+      "tmdbScore": 7.9,
+      "popularity": 280
+    },
+    {
+      "id": "series-255821",
+      "tmdbId": 255821,
+      "imdbId": null,
+      "type": "series",
+      "title": "Uncharted Archives: Deep Sea",
+      "year": 2025,
+      "latestYear": null,
+      "runtimeMinutes": null,
+      "seasons": 1,
+      "overview": "Marine biologists and deep-submersible pilots document newly discovered hydrothermal ecosystems miles beneath the Pacific Ocean floor.",
+      "genres": [
+        "documentary",
+        "adventure"
+      ],
+      "services": [
+        "disney",
+        "peacock"
+      ],
+      "posterPath": null,
+      "criticScore": null,
+      "audienceScore": null,
+      "certifiedFresh": false,
+      "imdbScore": 7.9,
+      "tmdbScore": 7.7,
+      "popularity": 130
+    }
+  ]
+}
