@@ -271,9 +271,13 @@ async function loadExistingLiveCache() {
 async function main() {
   await loadDotEnv();
 
-  const tmdbKey = process.env.TMDB_API_KEY || '';
-  const tmdbToken = process.env.TMDB_READ_ACCESS_TOKEN || '';
-  const mdblistKey = process.env.MDBLIST_API_KEY || '';
+  let tmdbKey = (process.env.TMDB_API_KEY || '').trim();
+  let tmdbToken = (process.env.TMDB_READ_ACCESS_TOKEN || '').trim();
+  if (!tmdbToken && (tmdbKey.startsWith('eyJ') || tmdbKey.length > 64)) {
+    tmdbToken = tmdbKey;
+    tmdbKey = '';
+  }
+  const mdblistKey = (process.env.MDBLIST_API_KEY || '').trim();
   const forceFull = process.argv.includes('--full');
 
   if (!tmdbKey && !tmdbToken) {
