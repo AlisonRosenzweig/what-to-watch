@@ -65,7 +65,12 @@ export function Header({
     <header className="site-header">
       <div className="header-inner">
         <div className="brand-lockup">
-          <img src="/icon.svg" alt="" className="brand-mark" aria-hidden="true" />
+          <img
+            src={`${import.meta.env.BASE_URL}icon.svg`}
+            alt=""
+            className="brand-mark"
+            aria-hidden="true"
+          />
           <div className="brand-text">
             <h1 className="brand-title">What to Watch</h1>
             <span className="brand-subtitle">US Streaming · Ranked by Rotten Tomatoes</span>

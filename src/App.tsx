@@ -63,7 +63,7 @@ export function App() {
 
   useEffect(() => {
     let cancelled = false;
-    fetch('/catalog.json')
+    fetch(`${import.meta.env.BASE_URL}catalog.json`)
       .then((res) => {
         if (!res.ok) throw new Error(`Failed to load catalog (${res.status})`);
         return res.json() as Promise<CatalogFile>;
